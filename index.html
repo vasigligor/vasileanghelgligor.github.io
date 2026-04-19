@@ -1,0 +1,1311 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Gligor Vasile-Anghel | Medic specialist gastroenterologie | Consult gastroenterologic</title>
+  <meta name="description" content="Dr. Gligor Vasile-Anghel, medic specialist gastroenterologie. Consult gastroenterologic, colonoscopie, gastroscopie și evaluarea afecțiunilor digestive. Programează-te online sau telefonic." />
+  <meta name="keywords" content="medic gastroenterolog, gastroenterologie, consult gastroenterologic, colonoscopie, gastroscopie, specialist gastroenterologie, afecțiuni digestive, investigații digestive, reflux gastroesofagian, gastrită, colon iritabil, polipi colonici" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Dr. Gligor Vasile-Anghel" />
+  <meta name="theme-color" content="#0f6b8f" />
+  <link rel="canonical" href="https://programari.memormed.ro/Appointments/IndexAppointments" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ro_RO" />
+  <meta property="og:title" content="Dr. Gligor Vasile-Anghel | Medic specialist gastroenterologie" />
+  <meta property="og:description" content="Consult gastroenterologic, colonoscopie, gastroscopie și investigații digestive, într-un cadru profesional și orientat către pacient." />
+  <meta property="og:url" content="https://programari.memormed.ro/Appointments/IndexAppointments" />
+  <meta property="og:site_name" content="Dr. Gligor Vasile-Anghel" />
+
+  <style>
+    :root {
+      --primary: #0f6b8f;
+      --primary-dark: #0a5875;
+      --secondary: #2f8f6b;
+      --light: #f4fbfd;
+      --white: #ffffff;
+      --text: #17313d;
+      --muted: #5f7882;
+      --border: #d8e7ec;
+      --accent: #f28c28; /* culoare diferită pentru butonul principal */
+      --accent-dark: #d87414;
+      --shadow: 0 12px 35px rgba(15, 107, 143, 0.10);
+      --radius: 18px;
+      --max-width: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: linear-gradient(180deg, #f8fcfd 0%, #eef7f9 100%);
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(100% - 32px, var(--max-width));
+      margin: 0 auto;
+    }
+
+    .section {
+      padding: 78px 0;
+    }
+
+    .section-title {
+      font-size: clamp(1.9rem, 2.8vw, 2.6rem);
+      line-height: 1.2;
+      margin-bottom: 14px;
+      color: var(--primary-dark);
+    }
+
+    .section-subtitle {
+      max-width: 760px;
+      color: var(--muted);
+      margin-bottom: 36px;
+      font-size: 1.02rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(47, 143, 107, 0.10);
+      color: var(--secondary);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(216, 231, 236, 0.95);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 14px 0;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+    }
+
+    .brand-role {
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      flex: 1;
+      justify-content: flex-end;
+      flex-wrap: wrap;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .nav a {
+      font-size: 0.96rem;
+      color: var(--text);
+      font-weight: 600;
+      transition: color 0.25s ease;
+    }
+
+    .nav a:hover,
+    .nav a:focus {
+      color: var(--primary);
+    }
+
+    .header-cta-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 6px;
+    }
+
+    .header-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--accent);
+      color: var(--white);
+      font-weight: 800;
+      padding: 13px 20px;
+      border-radius: 999px;
+      box-shadow: 0 10px 24px rgba(242, 140, 40, 0.28);
+      transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .header-cta:hover,
+    .header-cta:focus {
+      background: var(--accent-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px rgba(216, 116, 20, 0.30);
+    }
+
+    .header-phone {
+      font-size: 0.93rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+
+    .header-phone span {
+      color: var(--muted);
+      font-weight: 600;
+      margin-right: 4px;
+    }
+
+    .menu-toggle {
+      display: none;
+      border: none;
+      background: transparent;
+      font-size: 1.8rem;
+      color: var(--primary-dark);
+      cursor: pointer;
+      line-height: 1;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 84px 0 70px;
+      background:
+        radial-gradient(circle at top right, rgba(47, 143, 107, 0.13), transparent 30%),
+        radial-gradient(circle at left top, rgba(15, 107, 143, 0.12), transparent 32%),
+        linear-gradient(180deg, #f7fcfd 0%, #edf7f9 100%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 34px;
+      align-items: center;
+    }
+
+    .hero-content h1 {
+      font-size: clamp(2.2rem, 4vw, 4rem);
+      line-height: 1.1;
+      margin-bottom: 12px;
+      color: var(--primary-dark);
+    }
+
+    .hero-content h2 {
+      font-size: clamp(1.1rem, 2vw, 1.4rem);
+      color: var(--secondary);
+      margin-bottom: 18px;
+      font-weight: 700;
+    }
+
+    .hero-content p {
+      font-size: 1.05rem;
+      color: var(--muted);
+      max-width: 700px;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border-radius: 999px;
+      padding: 14px 22px;
+      font-weight: 800;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease, color 0.25s ease;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: var(--white);
+      box-shadow: 0 12px 24px rgba(15, 107, 143, 0.18);
+    }
+
+    .btn-primary:hover,
+    .btn-primary:focus {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: var(--white);
+      color: var(--primary-dark);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    .btn-secondary:hover,
+    .btn-secondary:focus {
+      transform: translateY(-2px);
+      border-color: rgba(15, 107, 143, 0.35);
+    }
+
+    .hero-highlights {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .highlight {
+      background: rgba(255, 255, 255, 0.86);
+      border: 1px solid rgba(216, 231, 236, 0.9);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .highlight strong {
+      display: block;
+      color: var(--primary-dark);
+      margin-bottom: 4px;
+      font-size: 1rem;
+    }
+
+    .highlight span {
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    .hero-card {
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid rgba(216, 231, 236, 0.95);
+      border-radius: 28px;
+      padding: 28px;
+      box-shadow: 0 20px 50px rgba(15, 107, 143, 0.12);
+      position: relative;
+      min-height: 420px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      inset: 16px;
+      border-radius: 20px;
+      background:
+        linear-gradient(135deg, rgba(15, 107, 143, 0.08), rgba(47, 143, 107, 0.08)),
+        url('') center/cover no-repeat;
+      border: 1px dashed rgba(15, 107, 143, 0.18);
+    }
+
+    .hero-card-content {
+      position: relative;
+      z-index: 1;
+      text-align: left;
+    }
+
+    .hero-card-label {
+      display: inline-block;
+      font-size: 0.85rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--secondary);
+      font-weight: 800;
+      margin-bottom: 16px;
+      background: rgba(47, 143, 107, 0.10);
+      padding: 8px 12px;
+      border-radius: 999px;
+    }
+
+    .hero-card h3 {
+      font-size: 1.7rem;
+      line-height: 1.25;
+      color: var(--primary-dark);
+      margin-bottom: 14px;
+    }
+
+    .hero-card p {
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .hero-card ul {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .hero-card li {
+      background: rgba(255, 255, 255, 0.75);
+      border: 1px solid rgba(216, 231, 236, 0.85);
+      border-radius: 14px;
+      padding: 12px 14px;
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    /* Cards */
+    .grid {
+      display: grid;
+      gap: 22px;
+    }
+
+    .services-grid {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .card:hover,
+    .card:focus-within {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 34px rgba(15, 107, 143, 0.12);
+      border-color: rgba(15, 107, 143, 0.26);
+    }
+
+    .card h3 {
+      font-size: 1.16rem;
+      color: var(--primary-dark);
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.97rem;
+    }
+
+    /* Info */
+    .info-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* Articles */
+    .articles-grid {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+
+    .article-card {
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .article-card button {
+      all: unset;
+      display: block;
+      width: 100%;
+      cursor: pointer;
+    }
+
+    .article-card .article-tag {
+      display: inline-block;
+      font-size: 0.82rem;
+      color: var(--secondary);
+      background: rgba(47, 143, 107, 0.10);
+      padding: 7px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .article-panel {
+      display: none;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .article-card.active .article-panel {
+      display: block;
+      animation: fadeIn 0.3s ease;
+    }
+
+    .article-card.active {
+      border-color: rgba(47, 143, 107, 0.30);
+    }
+
+    /* SEO section */
+    .seo-box {
+      background: linear-gradient(135deg, rgba(15, 107, 143, 0.08), rgba(47, 143, 107, 0.09));
+      border: 1px solid rgba(216, 231, 236, 0.95);
+      border-radius: 24px;
+      padding: 30px;
+      box-shadow: var(--shadow);
+    }
+
+    .seo-box p + p {
+      margin-top: 14px;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: grid;
+      gap: 16px;
+    }
+
+    .faq-item {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .faq-question {
+      width: 100%;
+      background: transparent;
+      border: none;
+      text-align: left;
+      padding: 18px 22px;
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      cursor: pointer;
+      transition: background 0.25s ease;
+    }
+
+    .faq-question:hover,
+    .faq-question:focus {
+      background: rgba(15, 107, 143, 0.04);
+    }
+
+    .faq-answer {
+      display: none;
+      padding: 0 22px 20px;
+      color: var(--muted);
+    }
+
+    .faq-item.active .faq-answer {
+      display: block;
+      animation: fadeIn 0.3s ease;
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .contact-card strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--primary-dark);
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .phone-link,
+    .whatsapp-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 18px;
+      border-radius: 999px;
+      font-weight: 800;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+    }
+
+    .phone-link {
+      background: var(--primary);
+      color: var(--white);
+      box-shadow: 0 12px 24px rgba(15, 107, 143, 0.18);
+    }
+
+    .phone-link:hover,
+    .phone-link:focus {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+
+    .whatsapp-link {
+      background: var(--secondary);
+      color: var(--white);
+      box-shadow: 0 12px 24px rgba(47, 143, 107, 0.18);
+    }
+
+    .whatsapp-link:hover,
+    .whatsapp-link:focus {
+      transform: translateY(-2px);
+      filter: brightness(0.96);
+    }
+
+    .disclaimer {
+      margin-top: 22px;
+      padding: 14px 16px;
+      border-left: 4px solid var(--accent);
+      background: rgba(242, 140, 40, 0.08);
+      border-radius: 12px;
+      color: #6b4b21;
+      font-size: 0.95rem;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: #0d3f53;
+      color: #e7f3f7;
+      padding: 34px 0;
+      margin-top: 28px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .footer-inner h3 {
+      font-size: 1.2rem;
+      margin-bottom: 4px;
+    }
+
+    .footer-inner p {
+      color: #c7dde5;
+      max-width: 720px;
+      font-size: 0.96rem;
+    }
+
+    .footer-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--accent);
+      color: var(--white);
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 800;
+      transition: transform 0.25s ease, background 0.25s ease;
+    }
+
+    .footer-link:hover,
+    .footer-link:focus {
+      background: var(--accent-dark);
+      transform: translateY(-2px);
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 1100px) {
+      .services-grid,
+      .articles-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .header-inner {
+        align-items: flex-start;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-wrap {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        padding-top: 10px;
+      }
+
+      .nav-wrap.open {
+        display: flex;
+      }
+
+      .nav {
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+      }
+
+      .header-cta-wrap {
+        align-items: flex-start;
+      }
+
+      .hero-highlights,
+      .info-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .articles-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 560px) {
+      .section {
+        padding: 62px 0;
+      }
+
+      .header-inner {
+        gap: 14px;
+      }
+
+      .brand-name {
+        font-size: 1.02rem;
+      }
+
+      .brand-role {
+        font-size: 0.86rem;
+      }
+
+      .header-cta {
+        width: 100%;
+        text-align: center;
+        padding: 12px 16px;
+      }
+
+      .header-phone {
+        font-size: 0.88rem;
+      }
+
+      .hero {
+        padding: 68px 0 54px;
+      }
+
+      .hero-card {
+        min-height: auto;
+        padding: 22px;
+      }
+
+      .hero-actions,
+      .contact-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .btn,
+      .phone-link,
+      .whatsapp-link,
+      .footer-link {
+        width: 100%;
+        text-align: center;
+      }
+
+      .services-grid,
+      .articles-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-inner {
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-name">Dr. Gligor Vasile-Anghel</div>
+        <div class="brand-role">Medic specialist gastroenterologie</div>
+      </div>
+
+      <button class="menu-toggle" aria-label="Deschide meniul" aria-expanded="false" aria-controls="navWrap">☰</button>
+
+      <div class="nav-wrap" id="navWrap">
+        <nav class="nav" aria-label="Meniu principal">
+          <a href="#despre">Despre</a>
+          <a href="#servicii">Servicii</a>
+          <a href="#investigatii">Investigații</a>
+          <a href="#articole">Articole</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-cta-wrap">
+          <a
+            class="header-cta"
+            href="https://programari.memormed.ro/Appointments/IndexAppointments"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Programează-te online"
+          >
+            Programează-te
+          </a>
+          <div class="header-phone"><span>Programări:</span> 0728.837.896</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="despre">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">Gastroenterologie • Consult și investigații digestive</span>
+          <h1>Dr. Gligor Vasile-Anghel</h1>
+          <h2>Medic specialist gastroenterologie</h2>
+          <p>
+            Ofer consult gastroenterologic și evaluare atentă pentru pacienții cu simptome sau afecțiuni digestive,
+            cu accent pe claritate, profesionalism și recomandări adaptate fiecărui caz. Investigațiile digestive,
+            precum colonoscopia și gastroscopia, au un rol esențial în diagnosticarea precoce și monitorizarea corectă
+            a problemelor digestive.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              class="btn btn-primary"
+              href="https://programari.memormed.ro/Appointments/IndexAppointments"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Programează-te online
+            </a>
+            <a class="btn btn-secondary" href="#contact">Vezi datele de contact</a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight">
+              <strong>Consult gastroenterologic</strong>
+              <span>Evaluare a simptomelor și a afecțiunilor digestive.</span>
+            </div>
+            <div class="highlight">
+              <strong>Colonoscopie și gastroscopie</strong>
+              <span>Investigații digestive importante pentru diagnostic.</span>
+            </div>
+            <div class="highlight">
+              <strong>Abordare clară și profesionistă</strong>
+              <span>Explicații pe înțelesul pacientului și plan de urmărire.</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Prezentare servicii">
+          <div class="hero-card-content">
+            <span class="hero-card-label"> Consultatii gastroenterologice fara timp de asteptare</span>
+            <h3>Îngrijire atentă pentru sănătatea digestivă</h3>
+            <p>
+              Nu ignora simptomele digestive. Programeaza o consultative si afla cauza reala a problemelor tale.
+            </p>
+            <ul>
+              <li>Consult pentru simptome digestive persistente</li>
+              <li>Efectuare colonoscopii si endoscopii fara timp de asteptare </li>
+              <li>Evaluare pentru reflux gastroesofagian, gastrită și colon iritabil</li>
+              <li>Monitorizare pentru polipi colonici și alte afecțiuni digestive</li>
+
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="servicii">
+      <div class="container">
+        <span class="badge">Servicii medicale</span>
+        <h2 class="section-title">Servicii de gastroenterologie</h2>
+        <p class="section-subtitle">
+          Activitatea medicală este orientată către diagnostic corect, recomandări clare și monitorizare atentă a
+          afecțiunilor digestive, într-un cadru profesionist și accesibil pacientului.
+        </p>
+
+        <div class="grid services-grid">
+          <article class="card">
+            <h3>Consult gastroenterologic</h3>
+            <p>
+              Evaluare completă pentru simptome digestive, dureri abdominale, arsuri, balonare, tulburări de tranzit
+              sau alte semne care necesită un medic gastroenterolog.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Colonoscopie</h3>
+            <p>
+              Investigație esențială pentru examinarea colonului, utilă în depistarea polipilor colonici, inflamațiilor
+              și altor modificări importante.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Gastroscopie</h3>
+            <p>
+              Procedură utilizată pentru evaluarea esofagului, stomacului și duodenului, frecvent indicată în reflux
+              gastroesofagian, gastrită sau dureri persistente în etajul abdominal superior.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Evaluare simptome digestive</h3>
+            <p>
+              Simptome precum greața, arsurile, constipația, diareea, balonarea sau scăderea în greutate necesită
+              uneori investigații digestive suplimentare și o abordare medicală atentă.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Monitorizare afecțiuni gastrointestinale</h3>
+            <p>
+              Urmărirea evoluției pentru pacienții cu boli digestive cunoscute, adaptarea recomandărilor și orientare
+              pentru investigații sau controale periodice.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="investigatii">
+      <div class="container">
+        <span class="badge">Informații utile pentru pacienți</span>
+        <h2 class="section-title">Explicații scurte despre consult și investigații digestive</h2>
+        <p class="section-subtitle">
+          Informațiile de mai jos sunt formulate clar și accesibil, pentru a ajuta pacienții să înțeleagă mai bine
+          rolul consultului gastroenterologic și al principalelor investigații.
+        </p>
+
+        <div class="grid info-grid">
+          <article class="card">
+            <h3>Ce este colonoscopia</h3>
+            <p>
+Colonoscopia este o investigație care permite examinarea interiorului intestinului gros, utilă pentru depistarea cauzelor simptomelor digestive, identificarea polipilor colonici și evaluarea sângerărilor sau tulburărilor de tranzit. Este esențială în screeningul pentru cancer colorectal, fiind recomandată începând cu vârsta de 45 de ani, chiar și în absența simptomelor, pentru depistarea precoce și prevenție.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Ce este gastroscopia</h3>
+            <p>
+              Gastroscopia este o procedură prin care se examinează esofagul, stomacul și prima porțiune a intestinului
+              subțire. Este frecvent utilă în reflux gastroesofagian, gastrită, dureri epigastrice, senzație de arsură,
+              greață sau dificultăți la înghițire.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Când este indicat consultul gastroenterologic</h3>
+            <p>
+              Un consult gastroenterologic este indicat atunci când apar simptome persistente precum balonarea,
+              constipația, diareea, durerile abdominale, arsurile, greața, senzația de reflux, scăderea poftei de
+              mâncare sau modificări ale tranzitului intestinal. Evaluarea timpurie poate orienta rapid diagnosticul.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Pregătirea înainte de investigații</h3>
+            <p>
+              Pregătirea corectă este foarte importantă pentru ca o colonoscopie sau o gastroscopie să ofere rezultate
+              utile. Pacientul primește recomandări specifice privind alimentația, lichidele, medicația și intervalul
+              de repaus alimentar, în funcție de investigația planificată.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Importanța diagnosticului precoce</h3>
+            <p>
+              Multe afecțiuni digestive pot fi tratate mai eficient atunci când sunt identificate la timp. Diagnosticul
+              precoce ajută la prevenirea complicațiilor, la alegerea tratamentului potrivit și la monitorizarea corectă
+              a evoluției pe termen lung.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="articole">
+      <div class="container">
+        <span class="badge">Articole medicale</span>
+        <h2 class="section-title">Informații scurte despre probleme digestive frecvente</h2>
+        <p class="section-subtitle">
+          Apasă pe fiecare card pentru a vedea o explicație scurtă, clară și utilă pentru pacient.
+        </p>
+
+        <div class="grid articles-grid">
+          <article class="card article-card" tabindex="0">
+            <button type="button" aria-expanded="false">
+              <span class="article-tag">Articol 1</span>
+              <h3>Reflux gastroesofagian</h3>
+              <p>
+                Arsurile și regurgitațiile acide pot afecta confortul zilnic și necesită evaluare dacă apar frecvent.
+              </p>
+              <div class="article-panel">
+                <p>
+                  Refluxul gastroesofagian apare atunci când conținutul acid din stomac urcă în esofag. Poate provoca
+                  arsuri în capul pieptului, gust acid, tuse sau răgușeală. Dacă simptomele sunt repetate, este util un
+                  consult gastroenterologic pentru evaluare și recomandări adecvate.
+                </p>
+              </div>
+            </button>
+          </article>
+
+          <article class="card article-card" tabindex="0">
+            <button type="button" aria-expanded="false">
+              <span class="article-tag">Articol 2</span>
+              <h3>Gastrita</h3>
+              <p>
+                Disconfortul gastric, greața sau senzația de arsură pot avea legătură cu inflamația mucoasei stomacului.
+              </p>
+              <div class="article-panel">
+                <p>
+                  Gastrita reprezintă inflamația mucoasei stomacului și se poate manifesta prin durere, arsură,
+                  greață, balonare sau senzație de plenitudine. Stabilirea cauzei este importantă, deoarece tratamentul
+                  diferă în funcție de contextul clinic și de investigațiile recomandate.
+                </p>
+              </div>
+            </button>
+          </article>
+
+          <article class="card article-card" tabindex="0">
+            <button type="button" aria-expanded="false">
+              <span class="article-tag">Articol 3</span>
+              <h3>Sindromul de colon iritabil</h3>
+              <p>
+                Balonarea, durerile abdominale și modificările de tranzit pot apărea în sindromul de colon iritabil.
+              </p>
+              <div class="article-panel">
+                <p>
+                  Colonul iritabil este o tulburare funcțională digestivă frecventă. Simptomele includ dureri abdominale,
+                  balonare, constipație, diaree sau alternanța acestora. Diagnosticul se stabilește după evaluare
+                  medicală, pentru a exclude alte afecțiuni digestive cu manifestări asemănătoare.
+                </p>
+              </div>
+            </button>
+          </article>
+
+          <article class="card article-card" tabindex="0">
+            <button type="button" aria-expanded="false">
+              <span class="article-tag">Articol 4</span>
+              <h3>Polipii colonici</h3>
+              <p>
+                Uneori nu produc simptome, dar pot fi depistați la colonoscopie și necesită monitorizare atentă.
+              </p>
+              <div class="article-panel">
+                <p>
+                  Polipii colonici sunt formațiuni care apar pe mucoasa colonului. Mulți nu produc simptome, motiv pentru
+                  care colonoscopia are un rol important în depistare. În funcție de tip, dimensiune și număr, medicul
+                  poate recomanda supraveghere sau tratament adecvat.
+                </p>
+              </div>
+            </button>
+          </article>
+
+          <article class="card article-card" tabindex="0">
+            <button type="button" aria-expanded="false">
+              <span class="article-tag">Articol 5</span>
+              <h3>Constipația cronică</h3>
+              <p>
+                Tranzitul intestinal lent poate afecta calitatea vieții și uneori necesită investigații digestive.
+              </p>
+              <div class="article-panel">
+                <p>
+                  Constipația cronică înseamnă scaune rare, dificile sau senzația de evacuare incompletă, pe o perioadă
+                  mai lungă. Poate avea cauze multiple, de la dietă și hidratare insuficientă până la alte afecțiuni
+                  digestive. Un consult gastroenterologic ajută la stabilirea pașilor potriviți.
+                </p>
+              </div>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="seo">
+      <div class="container">
+        <span class="badge">Gastroenterologie și prevenție</span>
+        <h2 class="section-title">Abordare medicală orientată spre claritate și diagnostic corect</h2>
+        <div class="seo-box">
+          <p>
+            Atunci când apar simptome persistente, evaluarea de către un <strong>medic gastroenterolog</strong> poate
+            face diferența între o problemă digestivă ușoară și o afecțiune care necesită investigații suplimentare.
+            În cadrul unui <strong>consult gastroenterologic</strong>, sunt analizate simptomele, istoricul medical și
+            nevoia unor <strong>investigații digestive</strong> precum <strong>colonoscopia</strong> sau
+            <strong>gastroscopia</strong>.
+          </p>
+          <p>
+            Domeniul de <strong>gastroenterologie</strong> include evaluarea și monitorizarea unor afecțiuni digestive
+            frecvente, precum <strong>refluxul gastroesofagian</strong>, <strong>gastrita</strong>,
+            <strong>sindromul de colon iritabil</strong>, <strong>constipația cronică</strong> sau prezența unor
+            <strong>polipi colonici</strong>. Recomandările sunt formulate clar, cu accent pe diagnostic precoce,
+            siguranță și urmărirea corectă a evoluției fiecărui pacient.
+          </p>
+          <p>
+            Alegerea unui <strong>specialist gastroenterologie</strong> este importantă atunci când simptomele se repetă,
+            se agravează sau afectează calitatea vieții. O evaluare la timp poate oferi direcție clară, liniște și un
+            plan medical potrivit.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <span class="badge">Întrebări frecvente</span>
+        <h2 class="section-title">FAQ</h2>
+        <p class="section-subtitle">
+          Răspunsuri scurte la câteva întrebări frecvente despre colonoscopie, gastroscopie și programare.
+        </p>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              Colonoscopia este dureroasă?
+            </button>
+            <div class="faq-answer">
+              <p>
+Colonoscopia este, în general, bine tolerată de majoritatea pacienților și nu este considerată o procedură dureroasă. De multe ori poate fi efectuată și fără anestezie, în funcție de preferința pacientului și recomandarea medicului, iar eventualul disconfort este de obicei ușor și de scurtă durată.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              Când este recomandată gastroscopia?
+            </button>
+            <div class="faq-answer">
+              <p>
+                Gastroscopia poate fi recomandată în cazul arsurilor frecvente, durerilor de stomac, refluxului,
+                senzației de greață, dificultăților la înghițire sau altor simptome persistente din sfera digestivă
+                superioară.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              Cum mă pot programa?
+            </button>
+            <div class="faq-answer">
+              <p>
+                Programarea se poate face online, prin butonul „Programează-te”, sau telefonic la
+                <strong>0728.837.896</strong>. Pentru WhatsApp sunt acceptate <strong>doar mesaje</strong>, la numărul
+                <strong>0747354032</strong>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <span class="badge">Contact și programări</span>
+        <h2 class="section-title">Date de contact</h2>
+        <p class="section-subtitle">
+          Pentru programări și informații, poți folosi telefonul sau WhatsApp. Pentru WhatsApp se acceptă doar mesaje.
+        </p>
+
+        <div class="contact-grid">
+          <div class="card contact-card">
+            <h3>Programări</h3>
+            <strong>Telefon programări: 0728.837.896</strong>
+            <p>
+              Număr dedicat pentru programări și informații administrative.
+            </p>
+
+            <div class="contact-actions">
+              <a class="phone-link" href="tel:+40728837896">Sună acum</a>
+              <a
+                class="btn btn-secondary"
+                href="https://programari.memormed.ro/Appointments/IndexAppointments"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Programează-te online
+              </a>
+            </div>
+          </div>
+
+          <div class="card contact-card">
+            <h3>WhatsApp</h3>
+            <strong>WhatsApp doar mesaje: 0747354032</strong>
+            <p>
+              Pentru comunicare prin WhatsApp se acceptă exclusiv mesaje scrise.
+            </p>
+
+            <div class="contact-actions">
+              <a
+                class="whatsapp-link"
+                href="https://wa.me/40747354032"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Trimite mesaj pe WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="disclaimer">
+          Informațiile prezentate pe acest site au rol informativ și nu înlocuiesc consultul medical, diagnosticul sau
+          recomandările personalizate oferite în cadrul unei evaluări de specialitate.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <h3>Dr. Gligor Vasile-Anghel</h3>
+        <p>
+          Medic specialist gastroenterologie. Consult gastroenterologic, evaluare pentru afecțiuni digestive și
+          orientare către investigații digestive precum colonoscopie și gastroscopie.
+        </p>
+      </div>
+
+      <a
+        class="footer-link"
+        href="https://programari.memormed.ro/Appointments/IndexAppointments"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Programează-te
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    // Meniu mobil
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navWrap = document.getElementById('navWrap');
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navWrap.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+
+    // Închide meniul la click pe link pe mobil
+    document.querySelectorAll('.nav a').forEach(link => {
+      link.addEventListener('click', () => {
+        navWrap.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Accordion pentru articole
+    const articleCards = document.querySelectorAll('.article-card');
+
+    articleCards.forEach(card => {
+      const button = card.querySelector('button');
+
+      const toggleArticle = () => {
+        const isActive = card.classList.contains('active');
+
+        articleCards.forEach(otherCard => {
+          otherCard.classList.remove('active');
+          otherCard.querySelector('button').setAttribute('aria-expanded', 'false');
+        });
+
+        if (!isActive) {
+          card.classList.add('active');
+          button.setAttribute('aria-expanded', 'true');
+        }
+      };
+
+      button.addEventListener('click', toggleArticle);
+
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          toggleArticle();
+        }
+      });
+    });
+
+    // Accordion FAQ
+    const faqItems = document.querySelectorAll('.faq-item');
+
+    faqItems.forEach(item => {
+      const question = item.querySelector('.faq-question');
+
+      question.addEventListener('click', () => {
+        const isActive = item.classList.contains('active');
+
+        faqItems.forEach(faq => {
+          faq.classList.remove('active');
+          faq.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+        });
+
+        if (!isActive) {
+          item.classList.add('active');
+          question.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
